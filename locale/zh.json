@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "网络代理",
+    "description": "为 DeepSeek Harness 提供局域网代理开关：支持 HTTP / HTTPS / SOCKS4 / SOCKS5，可设置不代理的地址列表；开启后 DSH 进程与子进程的全部出站流量强制走该代理，不使用 Windows 系统代理。",
+    "detail": "docs/DETAIL.md"
+  }
+}

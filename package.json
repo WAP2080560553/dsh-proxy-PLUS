@@ -1,0 +1,34 @@
+{
+  "name": "proxy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "局域网代理开关：让 DeepSeek Harness 的全部出站流量（模型请求、搜索、插件、子进程）强制经过 HTTP / HTTPS / SOCKS4 / SOCKS5 代理，支持不代理地址列表，不读取也不修改 Windows 系统代理。",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "README.md",
+    "index.js",
+    "lib",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

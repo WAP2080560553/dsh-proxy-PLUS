@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Network proxy",
+    "description": "LAN proxy switch for DeepSeek Harness: HTTP / HTTPS / SOCKS4 / SOCKS5 upstreams and a no-proxy list. When enabled, all outbound traffic from the DSH process and its child processes is forced through this proxy; the Windows system proxy is never used.",
+    "detail": "docs/DETAIL.md"
+  }
+}
