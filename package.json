@@ -1,8 +1,10 @@
 {
   "name": "proxy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
+  "license": "MIT",
+  "author": "WAP2080560553",
   "description": "局域网代理开关：让 DeepSeek Harness 的全部出站流量（模型请求、搜索、插件、子进程）强制经过 HTTP / HTTPS / SOCKS4 / SOCKS5 代理，支持不代理地址列表，不读取也不修改 Windows 系统代理。",
   "engines": {
     "dsh": "^0.3.0-rc.2"
@@ -14,6 +16,7 @@
     "./icon": "./icon.svg"
   },
   "files": [
+    "LICENSE",
     "README.md",
     "index.js",
     "lib",

@@ -6,8 +6,8 @@ HTTP / HTTPS / SOCKS4 / SOCKS5 代理，支持「不代理的地址列表」；�
 
 ## 下载
 
-- 插件包（`.tgz`，推荐）：[proxy-0.1.0.tgz](https://github.com/WAP2080560553/dsh-proxy-PLUS/releases/download/v0.1.0/proxy-0.1.0.tgz)
-- 完整目录（`.zip`，含源码与测试）：[dsh-lan-proxy-0.1.0.zip](https://github.com/WAP2080560553/dsh-proxy-PLUS/releases/download/v0.1.0/dsh-lan-proxy-0.1.0.zip)
+- 插件包（`.tgz`，推荐）：[proxy-0.1.1.tgz](https://github.com/WAP2080560553/dsh-proxy-PLUS/releases/download/v0.1.1/proxy-0.1.1.tgz)
+- 完整目录（`.zip`，含源码与测试）：[dsh-lan-proxy-0.1.1.zip](https://github.com/WAP2080560553/dsh-proxy-PLUS/releases/download/v0.1.1/dsh-lan-proxy-0.1.1.zip)
 
 源码与发布页：<https://github.com/WAP2080560553/dsh-proxy-PLUS>
 
@@ -18,16 +18,16 @@ HTTP / HTTPS / SOCKS4 / SOCKS5 代理，支持「不代理的地址列表」；�
 
 ### 方式 A：压缩包（推荐）
 
-1. 从上面的「下载」链接下载 `proxy-0.1.0.tgz`，复制到目标电脑任意目录，例如 `D:\Downloads\proxy-0.1.0.tgz`。
+1. 从上面的「下载」链接下载 `proxy-0.1.1.tgz`，复制到目标电脑任意目录，例如 `D:\Downloads\proxy-0.1.1.tgz`。
 2. 打开 DSH，进入 **设置 → 插件**（或插件管理页），点击 **添加插件**。
-3. 在「包名或地址」里填入该 `.tgz` 的**绝对路径**（如 `D:\Downloads\proxy-0.1.0.tgz`），点击安装。
+3. 在「包名或地址」里填入该 `.tgz` 的**绝对路径**（如 `D:\Downloads\proxy-0.1.1.tgz`），点击安装。
    安装完成后在插件列表里确认 `proxy` 已启用；刷新页面即可在 **设置** 里看到「网络代理」。
 
 > 也可以让 DSH 里的 agent 调用 `plugin_manager` 的 `install_bundle`，target 填 `.tgz` 的绝对路径。
 
 ### 方式 B：目录安装
 
-1. 下载并解压 `dsh-lan-proxy-0.1.0.zip` 到目标电脑，例如 `D:\dsh-lan-proxy`。
+1. 下载并解压 `dsh-lan-proxy-0.1.1.zip` 到目标电脑，例如 `D:\dsh-lan-proxy`。
 2. DSH → **设置 → 插件 → 添加插件**，在「包名或地址」里填解压后的目录绝对路径（如 `D:\dsh-lan-proxy`）。
 3. 安装完成后同样在插件列表确认 `proxy` 已启用。
 
@@ -63,3 +63,8 @@ HTTP / HTTPS / SOCKS4 / SOCKS5 代理，支持「不代理的地址列表」；�
 - `client.js` — 设置页 GUI
 - `docs/DETAIL.md` — 详细说明
 - `test/` — 引擎测试与 API 测试（可选运行）
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE) 发布：可以自由使用、复制、修改、合并、发布、分发、再许可和/或出售，
+包括商业用途；但必须保留版权声明与许可声明（署名 **WAP2080560553**）。
